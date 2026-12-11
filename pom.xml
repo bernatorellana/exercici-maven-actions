@@ -60,6 +60,13 @@
   <build>
     <pluginManagement>
       <plugins>
+        <!-- plugin per gestionar les versions dels POMs -->
+        <plugin>
+          <groupId>org.codehaus.mojo</groupId>
+          <artifactId>versions-maven-plugin</artifactId>
+          <version>2.25.1</version>
+        </plugin>
+
         <plugin>
           <artifactId>maven-clean-plugin</artifactId>
           <version>3.4.0</version>
