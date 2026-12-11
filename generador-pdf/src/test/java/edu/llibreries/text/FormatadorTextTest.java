@@ -23,4 +23,10 @@ public class FormatadorTextTest {
             assertTrue(linia.length() <= 10, "Línia massa llarga: " + linia);
         }
     }
+	
+	@Test
+    void petareSegur() {
+		assertTrue(false);
+	}
+	
 }
