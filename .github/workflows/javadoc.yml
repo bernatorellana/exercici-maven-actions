@@ -38,7 +38,7 @@ jobs:
       - name: Puja el javadoc
         uses: actions/upload-artifact@v7
         with:
-          name: javadoc
+          name: github-pages
           path: target/reports/apidocs
 
   deploy:
