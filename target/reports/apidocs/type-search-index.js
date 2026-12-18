@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"edu.llibreries.text","l":"FormatadorText"},{"p":"edu.llibreries.pdf","l":"GeneradorPdf"},{"p":"edu.llibreries","l":"Main"}];updateSearchResults();

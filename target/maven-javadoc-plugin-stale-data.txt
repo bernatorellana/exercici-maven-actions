@@ -1,0 +1,51 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+--no-fonts
+--class-path
+'C:/Users/Bernat/Desktop/Mila/ED/demo_maven/githubactions_javadoc/solucio/exercici-maven-actions/target/classes;C:/Users/Bernat/Desktop/Mila/ED/demo_maven/githubactions_javadoc/solucio/exercici-maven-actions/formatador-text/target/classes;C:/Users/Bernat/Desktop/Mila/ED/demo_maven/githubactions_javadoc/solucio/exercici-maven-actions/generador-pdf/target/classes;C:/Users/Bernat/.m2/repository/org/apache/commons/commons-text/1.15.0/commons-text-1.15.0.jar;C:/Users/Bernat/.m2/repository/org/apache/commons/commons-lang3/3.20.0/commons-lang3-3.20.0.jar;C:/Users/Bernat/.m2/repository/org/apache/pdfbox/pdfbox/3.0.8/pdfbox-3.0.8.jar;C:/Users/Bernat/.m2/repository/org/apache/pdfbox/pdfbox-io/3.0.8/pdfbox-io-3.0.8.jar;C:/Users/Bernat/.m2/repository/org/apache/pdfbox/fontbox/3.0.8/fontbox-3.0.8.jar;C:/Users/Bernat/.m2/repository/commons-logging/commons-logging/1.4.0/commons-logging-1.4.0.jar'
+-encoding
+'UTF-8'
+-protected
+--release
+17
+-sourcepath
+'C:/Users/Bernat/Desktop/Mila/ED/demo_maven/githubactions_javadoc/solucio/exercici-maven-actions/formatador-text/src/main/java;C:/Users/Bernat/Desktop/Mila/ED/demo_maven/githubactions_javadoc/solucio/exercici-maven-actions/formatador-text/target/generated-sources/annotations;C:/Users/Bernat/Desktop/Mila/ED/demo_maven/githubactions_javadoc/solucio/exercici-maven-actions/generador-pdf/src/main/java;C:/Users/Bernat/Desktop/Mila/ED/demo_maven/githubactions_javadoc/solucio/exercici-maven-actions/generador-pdf/target/generated-sources/annotations'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/Bernat/Desktop/Mila/ED/demo_maven/githubactions_javadoc/solucio/exercici-maven-actions/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-Xdoclint:none
+-doctitle
+'exercici-maven API'
+-use
+-version
+-windowtitle
+'exercici-maven API'
+edu.llibreries.text
+edu.llibreries
+edu.llibreries.pdf
+C:\Users\Bernat\Desktop\Mila\ED\demo_maven\githubactions_javadoc\solucio\exercici-maven-actions\formatador-text\src\main\java = 1797605795517
+C:\Users\Bernat\Desktop\Mila\ED\demo_maven\githubactions_javadoc\solucio\exercici-maven-actions\formatador-text\target\generated-sources\annotations = 1797611874325
+C:\Users\Bernat\Desktop\Mila\ED\demo_maven\githubactions_javadoc\solucio\exercici-maven-actions\generador-pdf\src\main\java = 1797605795543
+C:\Users\Bernat\Desktop\Mila\ED\demo_maven\githubactions_javadoc\solucio\exercici-maven-actions\generador-pdf\target\generated-sources\annotations = 1797611874878
+C:\Users\Bernat\Desktop\Mila\ED\demo_maven\githubactions_javadoc\solucio\exercici-maven-actions\target\reports\apidocs\allclasses-index.html = 1797611877276
+C:\Users\Bernat\Desktop\Mila\ED\demo_maven\githubactions_javadoc\solucio\exercici-maven-actions\target\reports\apidocs\allpackages-index.html = 1797611877279
+C:\Users\Bernat\Desktop\Mila\ED\demo_maven\githubactions_javadoc\solucio\exercici-maven-actions\target\reports\apidocs\element-list = 1797611877192
+C:\Users\Bernat\Desktop\Mila\ED\demo_maven\githubactions_javadoc\solucio\exercici-maven-actions\target\reports\apidocs\help-doc.html = 1797611877306
+C:\Users\Bernat\Desktop\Mila\ED\demo_maven\githubactions_javadoc\solucio\exercici-maven-actions\target\reports\apidocs\index-all.html = 1797611877295
+C:\Users\Bernat\Desktop\Mila\ED\demo_maven\githubactions_javadoc\solucio\exercici-maven-actions\target\reports\apidocs\index.html = 1797611877266
+C:\Users\Bernat\Desktop\Mila\ED\demo_maven\githubactions_javadoc\solucio\exercici-maven-actions\target\reports\apidocs\member-search-index.js = 1797611877285
+C:\Users\Bernat\Desktop\Mila\ED\demo_maven\githubactions_javadoc\solucio\exercici-maven-actions\target\reports\apidocs\module-search-index.js = 1797611877280
+C:\Users\Bernat\Desktop\Mila\ED\demo_maven\githubactions_javadoc\solucio\exercici-maven-actions\target\reports\apidocs\overview-summary.html = 1797611877301
+C:\Users\Bernat\Desktop\Mila\ED\demo_maven\githubactions_javadoc\solucio\exercici-maven-actions\target\reports\apidocs\overview-tree.html = 1797611877261
+C:\Users\Bernat\Desktop\Mila\ED\demo_maven\githubactions_javadoc\solucio\exercici-maven-actions\target\reports\apidocs\package-search-index.js = 1797611877281
+C:\Users\Bernat\Desktop\Mila\ED\demo_maven\githubactions_javadoc\solucio\exercici-maven-actions\target\reports\apidocs\search.html = 1797611877299
+C:\Users\Bernat\Desktop\Mila\ED\demo_maven\githubactions_javadoc\solucio\exercici-maven-actions\target\reports\apidocs\tag-search-index.js = 1797611877286
+C:\Users\Bernat\Desktop\Mila\ED\demo_maven\githubactions_javadoc\solucio\exercici-maven-actions\target\reports\apidocs\type-search-index.js = 1797611877282
